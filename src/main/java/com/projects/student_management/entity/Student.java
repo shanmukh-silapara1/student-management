@@ -4,6 +4,7 @@ import jakarta.persistence.*;
 import lombok.*;
 
 @Entity
+@Table(name = "students")
 @Getter
 @Setter
 @NoArgsConstructor
@@ -15,8 +16,13 @@ public class Student {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
+    @Column(name = "student_name")
     private String name;
+
+    @Column(unique = true)
     private String email;
+
     private String course;
+
     private Integer age;
 }

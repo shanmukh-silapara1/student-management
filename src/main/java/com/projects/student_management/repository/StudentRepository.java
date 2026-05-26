@@ -1,4 +1,10 @@
 package com.projects.student_management.repository;
 
-public interface StudentRepository {
+import com.projects.student_management.entity.Student;
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
+
+@Repository
+public interface StudentRepository extends JpaRepository<Student, Long> {
+
 }

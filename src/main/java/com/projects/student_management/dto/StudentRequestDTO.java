@@ -1,22 +1,33 @@
 package com.projects.student_management.dto;
 
-import jakarta.validation.constraints.*;
-import lombok.*;
-
-@Getter
-@Setter
 public class StudentRequestDTO {
 
-    @NotBlank
+    private Long id;
     private String name;
-
-    @Email
-    @NotBlank
     private String email;
 
-    @NotBlank
-    private String course;
+    // Getter Methods
+    public Long getId() {
+        return id;
+    }
 
-    @Min(5)
-    private Integer age;
+    public void setId(Long id) {
+        this.id = id;
+    }
+
+    public String getName() {
+        return name;
+    }
+
+    public void setName(String name) {
+        this.name = name;
+    }
+
+    public String getEmail() {
+        return email;
+    }
+
+    public void setEmail(String email) {
+        this.email = email;
+    }
 }
